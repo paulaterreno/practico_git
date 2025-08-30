@@ -1,2 +1,3 @@
 naturaleza
 generando error
+Modificado desde rama B
